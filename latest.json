@@ -1,7 +1,7 @@
 {
- "version": "1.43.0",
- "notes": "## 1.43.0\n- Inslaanregel: staat iets in de bonus dat je echt gebruikt, dan zegt de app hoeveel je er het best pakt en wat dat scheelt tot de volgende bonus. Bijvoorbeeld \"Pak er 12 · scheelt € 8,94\".\n- Het rekent met je gemiddelde gebruik uit je bonnen (of wat je zelf instelde), hoe lang het goed blijft en wanneer de volgende bonus verwacht wordt. Geen voorraad-gok: er wordt niets van je bonnen afgetrokken.\n- In je lijstje zet één tik het aantal goed. Op de productpagina staat de regel met de knop \"Zet N op je lijst\".\n- Alleen als het minstens een euro scheelt, zodat je lijstje rustig blijft.\n- Fix: \"Vanaf ... bonus\" verscheen soms bij producten die al in de bonus waren.",
- "apk": "apk/Bonusradar-1.43.0.apk",
- "size": 4736931,
- "sha256": "12691b89ecde31c45d7fbe07ebfa2fa65f8437534277e9258d531f35febae9cf"
+ "version": "1.44.0",
+ "notes": "## 1.44.0\n- Huishoudens: maak een huishouden en deel samen één lijstje. Bovenin home staat een pil (\"Alleen ik\" of de naam van je huis); tik erop om te wisselen. Je lijstje volgt je keuze.\n- Uitnodigen met een link die 7 dagen werkt, voor één persoon. Wie meedoet, laat jij eerst toe.\n- Beheer in Instellingen → Huishoudens: leden, beheerders, uitnodigingen, naam, iemand verwijderen of zelf verlaten.\n- Versleuteld: namen en het lijstje worden op de telefoons versleuteld. De server ziet alleen wie lid is.\n- Werkt ook zonder verbinding: wat je doet wordt gedeeld zodra er weer internet is.",
+ "apk": "apk/Bonusradar-1.44.0.apk",
+ "size": 4745463,
+ "sha256": "df40a904b8eb060967670bd1c5617d116a51b9e975fdd36745173b1433110fbf"
 }
