@@ -1,7 +1,7 @@
 {
- "version": "1.41.0",
- "notes": "## 1.41.0\n- Premium doet nu echt iets. Heb je AH Premium, dan rekent de app overal met 10% korting op biologisch en AH Terra: prijzen, kiloprijzen, je lijstje en \"goedkoopste per kilo\". Je ziet het als \"Premium −10%\" met de oude prijs doorgestreept.\n- Premium-pagina in Instellingen: wat Premium je opleverde, hoe vaak je de € 17,99 terugverdiende, en waar het vandaan komt (bio, Terra, Bonus Box, Premium-deals, koopzegelrente). Uit je eigen AH-account.\n- Geen Premium? Dan rekent de pagina uit of hij zich voor jou terugverdient, met AH's eigen inschatting en je bonnen.\n- Bonus-pagina: filter \"Premium\" als er Premium-deals zijn.\n- Wat je eet werkt overal: in Bladeren en op de Bonus-pagina verbergen we wat niet past (vegetarisch, lactosevrij, glutenvrij), met één tik toch te zien.",
- "apk": "apk/Bonusradar-1.41.0.apk",
- "size": 4735375,
- "sha256": "fc1833bce73e333eb13cdef9fd3b144de80c0afa8c5b4dfd1e634973f4730be6"
+ "version": "1.42.0",
+ "notes": "## 1.42.0\n- Elke soort bonus heeft nu een eigen kleur, overal in de app (lijstje, zoeken, Bonus-pagina, productpagina, home):\n  - oranje: AH Bonus van de week\n  - paars: persoonlijke bonus en je Bonus Box\n  - donkerblauw: Premium-deals\n  - groen: bio en Terra met je Premium-korting (\"Bio −10%\")\n  - rood: laatste kans in je winkel\n- De Bonus-pagina laat bovenaan zien wat de kleuren betekenen.",
+ "apk": "apk/Bonusradar-1.42.0.apk",
+ "size": 4736247,
+ "sha256": "6fcfcd931e00adfd81f0a6dce69b19e4e018901a32881721f0e8eb7e615ce17c"
 }
