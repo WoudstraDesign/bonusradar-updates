@@ -1,7 +1,7 @@
 {
- "version": "1.25.0",
- "notes": "## 1.25.0 Updates in de app\n- Bonusradar kijkt zelf of er een nieuwe versie is. Dan staat er bovenaan Radar \"Versie X staat klaar\" met Bijwerken.\n- Bijwerken downloadt de update, controleert hem en opent het installatiescherm van Android.\n- Instellingen: \"Zoek naar een nieuwe versie\".",
- "apk": "apk/Bonusradar-1.25.0.apk",
- "size": 4693251,
- "sha256": "c8ddd0bf4a745a877f8af610cd98af5e05445bb260129a2bf34c6d34794a4538"
+ "version": "1.26.0",
+ "notes": "## 1.26.0 Architectuur ronde 1: AH-koppeling\n- Elke AH-aanroep houdt nu bij wanneer hij het laatst werkte en wanneer hij faalde.\n- Instellingen: \"Koppeling met AH\" toont per onderdeel (bonnen, bonus, zoeken, recepten, winkels) of het werkt, en waarom niet.\n- Hapert iets belangrijks, dan staat er een rustige melding op Radar.\n- De app-versie die AH verwacht kan via de updates worden aangepast, zonder nieuwe APK.",
+ "apk": "apk/Bonusradar-1.26.0.apk",
+ "size": 4694619,
+ "sha256": "cdb1dd3bc5e29cbe5a358aeeb1f35f1b8845cd097cf57377653f360d6783e1c6"
 }
