@@ -1,7 +1,7 @@
 {
- "version": "1.34.0",
- "notes": "## 1.34.0 (2026-12-16)\n- Instellingen in de opbouw van de AH-app: bovenaan jij (naam, koppeling, knop Bonuskaart), daaronder rubrieken die elk een eigen pagina openen: Bonnen en besparing, Premium en sparen, Bonuskaart, Bonus Box, Jouw winkels, Wat je eet, Meldingen, AH-koppeling, Logboek, Je gegevens, App en hulp. Ontkoppelen staat los onderaan.\n- Nieuw: Wat je eet (vegetarisch, lactosevrij, glutenvrij, liever bio). Vervangers bij \"Ligt er niet\" en wisseltips houden er rekening mee.\n- Bonus Box-pagina met automatisch activeren en alle aanbiedingen van deze week.\n- Logboek als eigen pagina. Air Miles-kaart uit je account als AH hem doorgeeft.",
- "apk": "apk/Bonusradar-1.34.0.apk",
- "size": 4722895,
- "sha256": "f34d8896d118459a5c242cf86f61e836f114b90c84b45f73f69dcf64373a98e3"
+ "version": "1.35.0",
+ "notes": "## 1.35.0 (2026-12-16)\n- AH rekent: onder je lijstje staat nu de kassaprijs zoals AH hem zelf uitrekent, met alle bonus verrekend (\"AH rekent € 29,99, waarvan € 15,52 korting\").\n- Bonus Box: lukt de nieuwe manier van ophalen niet, dan valt de app terug op de bonuspagina van AH. Je ziet je aanbiedingen dus vaker.\n- Controleer koppeling met AH test nu ook: of AH onze app-versie nog accepteert, AH rekent, en bonuskaart en Premium.",
+ "apk": "apk/Bonusradar-1.35.0.apk",
+ "size": 4723427,
+ "sha256": "3ac290080811d4900b9864d1e25ef6c115e994413423503e1034000d7afdfb0b"
 }
