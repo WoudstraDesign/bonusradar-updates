@@ -1,7 +1,7 @@
 {
- "version": "1.35.0",
- "notes": "## 1.35.0 (2026-12-16)\n- AH rekent: onder je lijstje staat nu de kassaprijs zoals AH hem zelf uitrekent, met alle bonus verrekend (\"AH rekent € 29,99, waarvan € 15,52 korting\").\n- Bonus Box: lukt de nieuwe manier van ophalen niet, dan valt de app terug op de bonuspagina van AH. Je ziet je aanbiedingen dus vaker.\n- Controleer koppeling met AH test nu ook: of AH onze app-versie nog accepteert, AH rekent, en bonuskaart en Premium.",
- "apk": "apk/Bonusradar-1.35.0.apk",
- "size": 4723427,
- "sha256": "3ac290080811d4900b9864d1e25ef6c115e994413423503e1034000d7afdfb0b"
+ "version": "1.36.0",
+ "notes": "## 1.36.0 (2026-12-16)\n- AH-boodschappenlijst: onderaan je lijstje staat \"AH-boodschappenlijst\". Je ziet wat er in je AH-account op je lijst staat en haalt die producten met één knop naar je lijstje. Of je stuurt je lijstje naar AH, bijvoorbeeld voor de Appie-app of de bezorging.\n- Naar AH sturen voegt alleen toe; wat er al op je AH-lijst staat, blijft staan (ook losse woorden). Elke keer staat in het logboek.\n- Losse woorden op je AH-lijst halen we niet op, want je lijstje heeft alleen echte producten.",
+ "apk": "apk/Bonusradar-1.36.0.apk",
+ "size": 4724551,
+ "sha256": "a64ae5f2daf8bcb337dbeb7df9fc0a43301bb28818ff90e95ae383218cc79572"
 }
