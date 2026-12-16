@@ -1,7 +1,7 @@
 {
- "version": "1.40.0",
- "notes": "## 1.40.0\n- Jouw AH uit je account: heb je in de AH-app een vaste winkel, dan neemt Bonusradar die over (alleen als je zelf nog geen filiaal koos).\n- Winkelmodus laat zien in welke AH je bent en hoe lang hij nog open is (\"Open tot 22:00\", \"Nu dicht, morgen vanaf 08:00\").\n- Instellingen → Jouw winkels toont de openingstijd van vandaag.\n- Controleer koppeling: nieuwe check \"Jouw AH uit je account\".\n- Nieuw: Sparen-pagina. Koopzegels uit je bonnen per maand (dit jaar en alles samen), AH Premium en je Air Miles-kaart op één rustige pagina.",
- "apk": "apk/Bonusradar-1.40.0.apk",
- "size": 4732991,
- "sha256": "ab97d62f87e0fb1e77485094a591197de798b82977d026ad28cd0ac8e73a62c1"
+ "version": "1.41.0",
+ "notes": "## 1.41.0\n- Premium doet nu echt iets. Heb je AH Premium, dan rekent de app overal met 10% korting op biologisch en AH Terra: prijzen, kiloprijzen, je lijstje en \"goedkoopste per kilo\". Je ziet het als \"Premium −10%\" met de oude prijs doorgestreept.\n- Premium-pagina in Instellingen: wat Premium je opleverde, hoe vaak je de € 17,99 terugverdiende, en waar het vandaan komt (bio, Terra, Bonus Box, Premium-deals, koopzegelrente). Uit je eigen AH-account.\n- Geen Premium? Dan rekent de pagina uit of hij zich voor jou terugverdient, met AH's eigen inschatting en je bonnen.\n- Bonus-pagina: filter \"Premium\" als er Premium-deals zijn.\n- Wat je eet werkt overal: in Bladeren en op de Bonus-pagina verbergen we wat niet past (vegetarisch, lactosevrij, glutenvrij), met één tik toch te zien.",
+ "apk": "apk/Bonusradar-1.41.0.apk",
+ "size": 4735375,
+ "sha256": "fc1833bce73e333eb13cdef9fd3b144de80c0afa8c5b4dfd1e634973f4730be6"
 }
