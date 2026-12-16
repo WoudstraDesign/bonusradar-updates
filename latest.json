@@ -1,7 +1,7 @@
 {
- "version": "1.28.0",
- "notes": "## 1.28.0 Architectuur ronde 3 en 4: modules en tests\n- De schermcode is opgesplitst in 22 modules per scherm en functie (src/main/web/js); de app wordt daaruit samengesteld.\n- Elke versie draait nu eerst 11 automatische UI-tests (lijstje, vegen, toevoegen, home, winkelmodus, updates, koppeling). Faalt er één, dan komt de versie niet uit.\n- Voor jou verandert er niets zichtbaars.",
- "apk": "apk/Bonusradar-1.28.0.apk",
- "size": 4695487,
- "sha256": "f6e3a88c7844e6b0a72dcf32fd4e8540b4eaf426a0eb567e35610c7543579bc4"
+ "version": "1.29.0",
+ "notes": "## 1.29.0 (2026-12-16)\n- Nieuwe stijl, ronde 1: home heeft een blauwe kop met een eigen tekening, de titel \"Wat haal je vandaag?\" en een grote zoekbalk als hoofdactie, met een scanknop ernaast.\n- Je besparing staat als rustige regel onder de zoekbalk; tik erop voor Bespaard.\n- Grote banner alleen als het loont: 50% of meer korting op iets wat je vaak koopt, met \"Pak N\".\n- Menu onderin is een zwevende pil; de actieve tab is blauw met zijn naam.",
+ "apk": "apk/Bonusradar-1.29.0.apk",
+ "size": 4713895,
+ "sha256": "03b1435242e53b392e69e551663d16f74b4854b7f403a39137a8351e3c1badb7"
 }
