@@ -1,7 +1,7 @@
 {
- "version": "1.38.0",
- "notes": "## 1.38.0 (2026-12-16)\n- Nieuwe pagina Koken: Allerhande-recepten bij de bonus van deze week, en zelf zoeken naar een recept. Op home onder Koken staat \"Meer recepten en zoeken\".\n- Een recept is nu een eigen pagina met een grote foto. Je tikt aan wat je al in huis hebt (zout en peper staan al aan), en alleen wat je mist gaat op je lijstje. Wat al op je lijstje staat, slaan we over.\n- Bij elk ingrediënt zie je of het in de bonus is. De bereiding open je in de AH-app.",
- "apk": "apk/Bonusradar-1.38.0.apk",
- "size": 4728283,
- "sha256": "5e166c51877cc3683c8d644d0dc4b1235223e44c4fde9de917300ccb9ed986e2"
+ "version": "1.39.0",
+ "notes": "## 1.39.0\n- Nieuw: Bladeren per afdeling. Alle afdelingen van AH als tegels met foto, de afdelingen waar je het meest koopt eerst.\n- Een afdeling is een eigen pagina: subcategorieen als chips, producten op prijs per kilo (goedkoopste bovenaan), of per stuk, of bonus eerst. Geen advertenties of gesponsorde producten. Met + zet je het meteen op je lijst.\n- Bonus Box slimmer: zijn er meer aanbiedingen dan plekken, dan activeert de app eerst wat jij echt koopt (volgens je bonnen).\n- Controleer koppeling: nieuwe check \"Afdelingen bladeren\".",
+ "apk": "apk/Bonusradar-1.39.0.apk",
+ "size": 4730867,
+ "sha256": "84bc8106c2904d8d3d745cf3d458cb9ab3d3669492a44b114b981434f5975fab"
 }
