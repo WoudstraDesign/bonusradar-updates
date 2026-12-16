@@ -1,7 +1,7 @@
 {
- "version": "1.31.0",
- "notes": "## 1.31.0 (2026-12-16)\n- Bonus Box opnieuw gebouwd zoals de Appie-app hem zelf ophaalt (GraphQL). Je ziet je aanbiedingen met foto, korting en of ze aan staan.\n- Bonus Box automatisch activeren: elke keer dat de app bijwerkt, zet hij nieuwe aanbiedingen aan tot het maximum van AH. Ook met de hand: \"Activeer\" per aanbieding of \"Activeer alles\". Uit te zetten in Instellingen.\n- De Bonus Box wordt nu bij elke sync opgehaald, niet één keer per week; lukt het niet, dan zie je waarom en kun je opnieuw proberen.\n- Instellingen is een eigen scherm met groepen: AH-account, Bonus Box, Jij en je winkel, Je gegevens, App.\n- Logboek \"Wat de app in je AH-account deed\": elke schrijfactie, met tijd, door jou of automatisch, gelukt of niet. Afrekenen of bestellen doet de app nooit.\n- Filiaalknop bij Laatste kans staat altijd op één regel, in een knop.",
- "apk": "apk/Bonusradar-1.31.0.apk",
- "size": 4718235,
- "sha256": "93df36f70150f3a172a3273fdbaa456cd04e293526662dac2c0042d0f9b7ea32"
+ "version": "1.32.0",
+ "notes": "## 1.32.0 (2026-12-16)\n- Bonuskaart bij het afrekenen: in winkelmodus staat een knop Bonuskaart, en als alles in je mandje ligt \"Afrekenen: laat je bonuskaart zien\". De app haalt je eigen kaartnummer uit je AH-account en toont het als streepjescode, met je scherm op vol licht.\n- AH Premium: de app vraagt aan je AH-account of je Premium hebt en hoeveel het je al opleverde. Heb je het niet, dan zie je wat Premium je had bespaard. Geeft AH het niet door, dan zet je het zelf aan in Instellingen.\n- Instellingen heeft een groep \"Bonuskaart en Premium\".",
+ "apk": "apk/Bonusradar-1.32.0.apk",
+ "size": 4720115,
+ "sha256": "b38ac23fb8b496faadb4124ece117712e7d22eabbee50af2cccaa0ebf4e57101"
 }
