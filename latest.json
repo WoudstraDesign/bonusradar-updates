@@ -1,7 +1,7 @@
 {
- "version": "1.29.0",
- "notes": "## 1.29.0 (2026-12-16)\n- Nieuwe stijl, ronde 1: home heeft een blauwe kop met een eigen tekening, de titel \"Wat haal je vandaag?\" en een grote zoekbalk als hoofdactie, met een scanknop ernaast.\n- Je besparing staat als rustige regel onder de zoekbalk; tik erop voor Bespaard.\n- Grote banner alleen als het loont: 50% of meer korting op iets wat je vaak koopt, met \"Pak N\".\n- Menu onderin is een zwevende pil; de actieve tab is blauw met zijn naam.",
- "apk": "apk/Bonusradar-1.29.0.apk",
- "size": 4713895,
- "sha256": "03b1435242e53b392e69e551663d16f74b4854b7f403a39137a8351e3c1badb7"
+ "version": "1.30.0",
+ "notes": "## 1.30.0 (2026-12-16)\n- Kop op home: de tekening is weg. Er staat nu de beste echte deal van jouw producten, met foto en de echte korting. Tik erop en je ziet het product.\n- De grote banner eronder komt alleen bij een tweede product met 50% of meer dat je vaak koopt.\n- Zoeken in de nieuwe stijl: zoekveld met Klaar, filters Alles, In de bonus en Mijn favorieten, rijen in één witte kaart met prijs, oude prijs en een ronde +.\n- Zonder zoekwoord zie je je favorieten en wat je vaak koopt.\n- \"Toegevoegd\"-melding met de foto van het product en Ongedaan. Meldingen zijn nu wit.",
+ "apk": "apk/Bonusradar-1.30.0.apk",
+ "size": 4715415,
+ "sha256": "d06ccaf31e8876d19f4ae943e5893b3c8fddd1a59981e0cbec69504b4287e127"
 }
