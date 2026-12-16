@@ -1,7 +1,7 @@
 {
- "version": "1.32.0",
- "notes": "## 1.32.0 (2026-12-16)\n- Bonuskaart bij het afrekenen: in winkelmodus staat een knop Bonuskaart, en als alles in je mandje ligt \"Afrekenen: laat je bonuskaart zien\". De app haalt je eigen kaartnummer uit je AH-account en toont het als streepjescode, met je scherm op vol licht.\n- AH Premium: de app vraagt aan je AH-account of je Premium hebt en hoeveel het je al opleverde. Heb je het niet, dan zie je wat Premium je had bespaard. Geeft AH het niet door, dan zet je het zelf aan in Instellingen.\n- Instellingen heeft een groep \"Bonuskaart en Premium\".",
- "apk": "apk/Bonusradar-1.32.0.apk",
- "size": 4720115,
- "sha256": "b38ac23fb8b496faadb4124ece117712e7d22eabbee50af2cccaa0ebf4e57101"
+ "version": "1.32.1",
+ "notes": "## 1.32.1 (2026-12-16)\n- Producten: elke afdeling staat nog maar één keer. Eerst stond bijvoorbeeld \"Pasta, rijst en wereldkeuken\" onder \"Nu in de bonus\" én onder \"Geen bonus\". Nu is het één lijst per afdeling, met bonusproducten bovenaan. De chips bovenaan filteren nog steeds op bonusweek.",
+ "apk": "apk/Bonusradar-1.32.1.apk",
+ "size": 4720183,
+ "sha256": "16b7a4b50eb96e8b4e923041d5ba02e7a5a3eb716c06df0dd1f9a7186e421823"
 }
