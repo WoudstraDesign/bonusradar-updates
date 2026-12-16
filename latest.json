@@ -1,7 +1,7 @@
 {
- "version": "1.30.0",
- "notes": "## 1.30.0 (2026-12-16)\n- Kop op home: de tekening is weg. Er staat nu de beste echte deal van jouw producten, met foto en de echte korting. Tik erop en je ziet het product.\n- De grote banner eronder komt alleen bij een tweede product met 50% of meer dat je vaak koopt.\n- Zoeken in de nieuwe stijl: zoekveld met Klaar, filters Alles, In de bonus en Mijn favorieten, rijen in één witte kaart met prijs, oude prijs en een ronde +.\n- Zonder zoekwoord zie je je favorieten en wat je vaak koopt.\n- \"Toegevoegd\"-melding met de foto van het product en Ongedaan. Meldingen zijn nu wit.",
- "apk": "apk/Bonusradar-1.30.0.apk",
- "size": 4715415,
- "sha256": "d06ccaf31e8876d19f4ae943e5893b3c8fddd1a59981e0cbec69504b4287e127"
+ "version": "1.31.0",
+ "notes": "## 1.31.0 (2026-12-16)\n- Bonus Box opnieuw gebouwd zoals de Appie-app hem zelf ophaalt (GraphQL). Je ziet je aanbiedingen met foto, korting en of ze aan staan.\n- Bonus Box automatisch activeren: elke keer dat de app bijwerkt, zet hij nieuwe aanbiedingen aan tot het maximum van AH. Ook met de hand: \"Activeer\" per aanbieding of \"Activeer alles\". Uit te zetten in Instellingen.\n- De Bonus Box wordt nu bij elke sync opgehaald, niet één keer per week; lukt het niet, dan zie je waarom en kun je opnieuw proberen.\n- Instellingen is een eigen scherm met groepen: AH-account, Bonus Box, Jij en je winkel, Je gegevens, App.\n- Logboek \"Wat de app in je AH-account deed\": elke schrijfactie, met tijd, door jou of automatisch, gelukt of niet. Afrekenen of bestellen doet de app nooit.\n- Filiaalknop bij Laatste kans staat altijd op één regel, in een knop.",
+ "apk": "apk/Bonusradar-1.31.0.apk",
+ "size": 4718235,
+ "sha256": "93df36f70150f3a172a3273fdbaa456cd04e293526662dac2c0042d0f9b7ea32"
 }
