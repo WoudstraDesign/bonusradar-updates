@@ -1,7 +1,7 @@
 {
- "version": "1.33.0",
- "notes": "## 1.33.0 (2026-12-16)\n- Afvinken op je lijstje telt nooit als gekocht; alleen je bon bepaalt dat. In winkelmodus staat dat er nu ook bij.\n- Productpagina: geen gok meer over wat je in huis hebt. Je ziet feiten uit je bonnen: laatst gekocht (hoeveel en wanneer), hoe vaak je het koopt, en hoeveel stuks er in een pak zitten (\"1 pak = 10 cups\").\n- Verbruik leesbaar: \"1 per 4 weken\" in plaats van \"1/4 per week\".\n- Thuisvoorraad (in Instellingen, standaard uit) rekent alleen nog met wat je zelf invult, niet met een schatting uit je bon. Met meer mensen in huis klopt dat beter.\n- Zoeken bij AH: advertenties en gesponsorde producten worden eruit gefilterd.",
- "apk": "apk/Bonusradar-1.33.0.apk",
- "size": 4720951,
- "sha256": "2214001accbb711701e7946abeb65c89ccba00a9efed4072b7e1eb3eb65c823e"
+ "version": "1.34.0",
+ "notes": "## 1.34.0 (2026-12-16)\n- Instellingen in de opbouw van de AH-app: bovenaan jij (naam, koppeling, knop Bonuskaart), daaronder rubrieken die elk een eigen pagina openen: Bonnen en besparing, Premium en sparen, Bonuskaart, Bonus Box, Jouw winkels, Wat je eet, Meldingen, AH-koppeling, Logboek, Je gegevens, App en hulp. Ontkoppelen staat los onderaan.\n- Nieuw: Wat je eet (vegetarisch, lactosevrij, glutenvrij, liever bio). Vervangers bij \"Ligt er niet\" en wisseltips houden er rekening mee.\n- Bonus Box-pagina met automatisch activeren en alle aanbiedingen van deze week.\n- Logboek als eigen pagina. Air Miles-kaart uit je account als AH hem doorgeeft.",
+ "apk": "apk/Bonusradar-1.34.0.apk",
+ "size": 4722895,
+ "sha256": "f34d8896d118459a5c242cf86f61e836f114b90c84b45f73f69dcf64373a98e3"
 }
