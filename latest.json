@@ -1,7 +1,7 @@
 {
- "version": "1.36.0",
- "notes": "## 1.36.0 (2026-12-16)\n- AH-boodschappenlijst: onderaan je lijstje staat \"AH-boodschappenlijst\". Je ziet wat er in je AH-account op je lijst staat en haalt die producten met één knop naar je lijstje. Of je stuurt je lijstje naar AH, bijvoorbeeld voor de Appie-app of de bezorging.\n- Naar AH sturen voegt alleen toe; wat er al op je AH-lijst staat, blijft staan (ook losse woorden). Elke keer staat in het logboek.\n- Losse woorden op je AH-lijst halen we niet op, want je lijstje heeft alleen echte producten.",
- "apk": "apk/Bonusradar-1.36.0.apk",
- "size": 4724551,
- "sha256": "a64ae5f2daf8bcb337dbeb7df9fc0a43301bb28818ff90e95ae383218cc79572"
+ "version": "1.37.0",
+ "notes": "## 1.37.0 (2026-12-16)\n- Nieuwe pagina Bonus: de hele bonus van AH van deze week en, zodra AH hem publiceert, van volgende week, per afdeling. Op home staat de ingang \"Alle bonus van deze week\".\n- Filters: Alles, Mijn producten (wat je volgt of vaak koopt, met een hartje) en Echte deal (minstens 30% goedkoper per stuk, dus bij 1+1 de prijs per stuk).\n- Per aanbieding: foto, actie, prijs per stuk of kilo en de oude prijs. Tik opent het product.",
+ "apk": "apk/Bonusradar-1.37.0.apk",
+ "size": 4726415,
+ "sha256": "d9d80cfe74d4a62c03b3111a0574d71f604ce6f110fb9955011e4fe92a81fd92"
 }
