@@ -1,7 +1,7 @@
 {
- "version": "1.26.0",
- "notes": "## 1.26.0 Architectuur ronde 1: AH-koppeling\n- Elke AH-aanroep houdt nu bij wanneer hij het laatst werkte en wanneer hij faalde.\n- Instellingen: \"Koppeling met AH\" toont per onderdeel (bonnen, bonus, zoeken, recepten, winkels) of het werkt, en waarom niet.\n- Hapert iets belangrijks, dan staat er een rustige melding op Radar.\n- De app-versie die AH verwacht kan via de updates worden aangepast, zonder nieuwe APK.",
- "apk": "apk/Bonusradar-1.26.0.apk",
- "size": 4694619,
- "sha256": "cdb1dd3bc5e29cbe5a358aeeb1f35f1b8845cd097cf57377653f360d6783e1c6"
+ "version": "1.27.0",
+ "notes": "## 1.27.0 Architectuur ronde 2: kern en opslag\n- Back-up gaat nu vanzelf: elke week een bestand in Downloads/Bonusradar (de laatste 4 blijven bewaard). Dat bestand blijft staan, ook als je de app verwijdert.\n- Terugzetten: kies het back-upbestand direct, plakken kan nog steeds.\n- Je instellingen staan nu ook in de database van de app, zodat ze niet zomaar verdwijnen.\n- Onder de motorkap: knoppen werken via acties met een naam, zodat er bij nieuwe functies minder mis kan gaan.",
+ "apk": "apk/Bonusradar-1.27.0.apk",
+ "size": 4695487,
+ "sha256": "0750f795ca6ac19c51573e15e47db046699f4541d936de0ad8d8787c96ec8d52"
 }
