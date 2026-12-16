@@ -1,7 +1,7 @@
 {
- "version": "1.42.0",
- "notes": "## 1.42.0\n- Elke soort bonus heeft nu een eigen kleur, overal in de app (lijstje, zoeken, Bonus-pagina, productpagina, home):\n  - oranje: AH Bonus van de week\n  - paars: persoonlijke bonus en je Bonus Box\n  - donkerblauw: Premium-deals\n  - groen: bio en Terra met je Premium-korting (\"Bio −10%\")\n  - rood: laatste kans in je winkel\n- De Bonus-pagina laat bovenaan zien wat de kleuren betekenen.",
- "apk": "apk/Bonusradar-1.42.0.apk",
- "size": 4736247,
- "sha256": "6fcfcd931e00adfd81f0a6dce69b19e4e018901a32881721f0e8eb7e615ce17c"
+ "version": "1.43.0",
+ "notes": "## 1.43.0\n- Inslaanregel: staat iets in de bonus dat je echt gebruikt, dan zegt de app hoeveel je er het best pakt en wat dat scheelt tot de volgende bonus. Bijvoorbeeld \"Pak er 12 · scheelt € 8,94\".\n- Het rekent met je gemiddelde gebruik uit je bonnen (of wat je zelf instelde), hoe lang het goed blijft en wanneer de volgende bonus verwacht wordt. Geen voorraad-gok: er wordt niets van je bonnen afgetrokken.\n- In je lijstje zet één tik het aantal goed. Op de productpagina staat de regel met de knop \"Zet N op je lijst\".\n- Alleen als het minstens een euro scheelt, zodat je lijstje rustig blijft.\n- Fix: \"Vanaf ... bonus\" verscheen soms bij producten die al in de bonus waren.",
+ "apk": "apk/Bonusradar-1.43.0.apk",
+ "size": 4736931,
+ "sha256": "12691b89ecde31c45d7fbe07ebfa2fa65f8437534277e9258d531f35febae9cf"
 }
