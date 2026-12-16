@@ -1,7 +1,7 @@
 {
- "version": "1.45.0",
- "notes": "## 1.45.0\n- Bonnen delen met je huishouden: na een nieuwe bon krijg je één melding met Stuur en Bekijk. Stuur deelt direct, ook als de app dicht is.\n- Bekijk: vink uit wat van jou blijft. Twee keer hetzelfde uitgevinkt? Dan kun je het altijd privé houden.\n- Doe je niets, dan gaat de bon na 24 uur vanzelf, zonder wat privé is. Terugnemen kan 7 dagen, vanaf de bon.\n- Je huis ziet alleen producten en aantallen. Prijzen en je naam alleen als je dat aanzet (Instellingen → Huishoudens).\n- Bonnen van het huis op de pagina van je huis, en één melding als jullie allebei hetzelfde kochten.",
- "apk": "apk/Bonusradar-1.45.0.apk",
- "size": 4768663,
- "sha256": "f057b1c3b2ae07ff06f2f171eb5a92445db776bf0728d7f90c459b8bb0007c77"
+ "version": "1.46.0",
+ "notes": "## 1.46.0\n- Voorraad voor je huishouden: staat je lijstje op een huis, dan staat er onderin een tab Voorraad.\n- Gedeelde bonnen vullen hem vanzelf. Kastproducten tellen altijd mee, vers en snacks alleen als je meer koopt dan normaal, en gekoeld niet.\n- Per stuk, tempo of pot (vol / half / bijna op / op). De app leert het tempo, of jij zet het vast.\n- Veeg naar links = op, en het komt op het lijstje. Veeg naar rechts = half.\n- Kastronde en scannen om de voorraad in een paar minuten te vullen.",
+ "apk": "apk/Bonusradar-1.46.0.apk",
+ "size": 4776983,
+ "sha256": "d1af03530969db7a61a31c8fb695a973eadfaa8a3028ab55505b269949f1ced1"
 }
