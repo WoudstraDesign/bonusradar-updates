@@ -1,7 +1,7 @@
 {
- "version": "1.39.0",
- "notes": "## 1.39.0\n- Nieuw: Bladeren per afdeling. Alle afdelingen van AH als tegels met foto, de afdelingen waar je het meest koopt eerst.\n- Een afdeling is een eigen pagina: subcategorieen als chips, producten op prijs per kilo (goedkoopste bovenaan), of per stuk, of bonus eerst. Geen advertenties of gesponsorde producten. Met + zet je het meteen op je lijst.\n- Bonus Box slimmer: zijn er meer aanbiedingen dan plekken, dan activeert de app eerst wat jij echt koopt (volgens je bonnen).\n- Controleer koppeling: nieuwe check \"Afdelingen bladeren\".",
- "apk": "apk/Bonusradar-1.39.0.apk",
- "size": 4730867,
- "sha256": "84bc8106c2904d8d3d745cf3d458cb9ab3d3669492a44b114b981434f5975fab"
+ "version": "1.40.0",
+ "notes": "## 1.40.0\n- Jouw AH uit je account: heb je in de AH-app een vaste winkel, dan neemt Bonusradar die over (alleen als je zelf nog geen filiaal koos).\n- Winkelmodus laat zien in welke AH je bent en hoe lang hij nog open is (\"Open tot 22:00\", \"Nu dicht, morgen vanaf 08:00\").\n- Instellingen → Jouw winkels toont de openingstijd van vandaag.\n- Controleer koppeling: nieuwe check \"Jouw AH uit je account\".\n- Nieuw: Sparen-pagina. Koopzegels uit je bonnen per maand (dit jaar en alles samen), AH Premium en je Air Miles-kaart op één rustige pagina.",
+ "apk": "apk/Bonusradar-1.40.0.apk",
+ "size": 4732991,
+ "sha256": "ab97d62f87e0fb1e77485094a591197de798b82977d026ad28cd0ac8e73a62c1"
 }
