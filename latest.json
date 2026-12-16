@@ -1,7 +1,7 @@
 {
- "version": "1.37.0",
- "notes": "## 1.37.0 (2026-12-16)\n- Nieuwe pagina Bonus: de hele bonus van AH van deze week en, zodra AH hem publiceert, van volgende week, per afdeling. Op home staat de ingang \"Alle bonus van deze week\".\n- Filters: Alles, Mijn producten (wat je volgt of vaak koopt, met een hartje) en Echte deal (minstens 30% goedkoper per stuk, dus bij 1+1 de prijs per stuk).\n- Per aanbieding: foto, actie, prijs per stuk of kilo en de oude prijs. Tik opent het product.",
- "apk": "apk/Bonusradar-1.37.0.apk",
- "size": 4726415,
- "sha256": "d9d80cfe74d4a62c03b3111a0574d71f604ce6f110fb9955011e4fe92a81fd92"
+ "version": "1.38.0",
+ "notes": "## 1.38.0 (2026-12-16)\n- Nieuwe pagina Koken: Allerhande-recepten bij de bonus van deze week, en zelf zoeken naar een recept. Op home onder Koken staat \"Meer recepten en zoeken\".\n- Een recept is nu een eigen pagina met een grote foto. Je tikt aan wat je al in huis hebt (zout en peper staan al aan), en alleen wat je mist gaat op je lijstje. Wat al op je lijstje staat, slaan we over.\n- Bij elk ingrediënt zie je of het in de bonus is. De bereiding open je in de AH-app.",
+ "apk": "apk/Bonusradar-1.38.0.apk",
+ "size": 4728283,
+ "sha256": "5e166c51877cc3683c8d644d0dc4b1235223e44c4fde9de917300ccb9ed986e2"
 }
