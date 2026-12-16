@@ -1,0 +1,7 @@
+{
+ "version": "1.25.0",
+ "notes": "## 1.25.0 Updates in de app\n- Bonusradar kijkt zelf of er een nieuwe versie is. Dan staat er bovenaan Radar \"Versie X staat klaar\" met Bijwerken.\n- Bijwerken downloadt de update, controleert hem en opent het installatiescherm van Android.\n- Instellingen: \"Zoek naar een nieuwe versie\".",
+ "apk": "apk/Bonusradar-1.25.0.apk",
+ "size": 4693251,
+ "sha256": "c8ddd0bf4a745a877f8af610cd98af5e05445bb260129a2bf34c6d34794a4538"
+}
