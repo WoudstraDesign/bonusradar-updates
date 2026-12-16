@@ -1,7 +1,7 @@
 {
- "version": "1.27.0",
- "notes": "## 1.27.0 Architectuur ronde 2: kern en opslag\n- Back-up gaat nu vanzelf: elke week een bestand in Downloads/Bonusradar (de laatste 4 blijven bewaard). Dat bestand blijft staan, ook als je de app verwijdert.\n- Terugzetten: kies het back-upbestand direct, plakken kan nog steeds.\n- Je instellingen staan nu ook in de database van de app, zodat ze niet zomaar verdwijnen.\n- Onder de motorkap: knoppen werken via acties met een naam, zodat er bij nieuwe functies minder mis kan gaan.",
- "apk": "apk/Bonusradar-1.27.0.apk",
+ "version": "1.28.0",
+ "notes": "## 1.28.0 Architectuur ronde 3 en 4: modules en tests\n- De schermcode is opgesplitst in 22 modules per scherm en functie (src/main/web/js); de app wordt daaruit samengesteld.\n- Elke versie draait nu eerst 11 automatische UI-tests (lijstje, vegen, toevoegen, home, winkelmodus, updates, koppeling). Faalt er één, dan komt de versie niet uit.\n- Voor jou verandert er niets zichtbaars.",
+ "apk": "apk/Bonusradar-1.28.0.apk",
  "size": 4695487,
- "sha256": "0750f795ca6ac19c51573e15e47db046699f4541d936de0ad8d8787c96ec8d52"
+ "sha256": "f6e3a88c7844e6b0a72dcf32fd4e8540b4eaf426a0eb567e35610c7543579bc4"
 }
