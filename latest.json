@@ -1,7 +1,7 @@
 {
- "version": "1.32.1",
- "notes": "## 1.32.1 (2026-12-16)\n- Producten: elke afdeling staat nog maar één keer. Eerst stond bijvoorbeeld \"Pasta, rijst en wereldkeuken\" onder \"Nu in de bonus\" én onder \"Geen bonus\". Nu is het één lijst per afdeling, met bonusproducten bovenaan. De chips bovenaan filteren nog steeds op bonusweek.",
- "apk": "apk/Bonusradar-1.32.1.apk",
- "size": 4720183,
- "sha256": "16b7a4b50eb96e8b4e923041d5ba02e7a5a3eb716c06df0dd1f9a7186e421823"
+ "version": "1.33.0",
+ "notes": "## 1.33.0 (2026-12-16)\n- Afvinken op je lijstje telt nooit als gekocht; alleen je bon bepaalt dat. In winkelmodus staat dat er nu ook bij.\n- Productpagina: geen gok meer over wat je in huis hebt. Je ziet feiten uit je bonnen: laatst gekocht (hoeveel en wanneer), hoe vaak je het koopt, en hoeveel stuks er in een pak zitten (\"1 pak = 10 cups\").\n- Verbruik leesbaar: \"1 per 4 weken\" in plaats van \"1/4 per week\".\n- Thuisvoorraad (in Instellingen, standaard uit) rekent alleen nog met wat je zelf invult, niet met een schatting uit je bon. Met meer mensen in huis klopt dat beter.\n- Zoeken bij AH: advertenties en gesponsorde producten worden eruit gefilterd.",
+ "apk": "apk/Bonusradar-1.33.0.apk",
+ "size": 4720951,
+ "sha256": "2214001accbb711701e7946abeb65c89ccba00a9efed4072b7e1eb3eb65c823e"
 }
