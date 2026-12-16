@@ -1,7 +1,7 @@
 {
- "version": "1.46.0",
- "notes": "## 1.46.0\n- Voorraad voor je huishouden: staat je lijstje op een huis, dan staat er onderin een tab Voorraad.\n- Gedeelde bonnen vullen hem vanzelf. Kastproducten tellen altijd mee, vers en snacks alleen als je meer koopt dan normaal, en gekoeld niet.\n- Per stuk, tempo of pot (vol / half / bijna op / op). De app leert het tempo, of jij zet het vast.\n- Veeg naar links = op, en het komt op het lijstje. Veeg naar rechts = half.\n- Kastronde en scannen om de voorraad in een paar minuten te vullen.",
- "apk": "apk/Bonusradar-1.46.0.apk",
- "size": 4776983,
- "sha256": "d1af03530969db7a61a31c8fb695a973eadfaa8a3028ab55505b269949f1ced1"
+ "version": "1.47.0",
+ "notes": "## 1.47.0\n- Koken: onder elk recept staat Gekookt. De ingrediënten gaan in één keer lager in de voorraad, met Ongedaan.\n- Om 20:00 komt één rustige vraag \"Wat hebben jullie gegeten?\", alleen als niemand kookte. Overslaan mag. Tijd en aan/uit in Instellingen → Huishoudens.\n- Eigen gerechten: tik 2 of meer producten aan en bewaar het. De volgende keer staat het bovenaan, voor iedereen in huis.\n- Weggegooid: tik het aan bij een product in de voorraad. Onderin de Voorraad-tab zie je wat er deze maand weg ging.",
+ "apk": "apk/Bonusradar-1.47.0.apk",
+ "size": 4781163,
+ "sha256": "89a11f6c1a0ea636b881a92c95273dac67492060a31d3139304ceb4c37acd206"
 }
