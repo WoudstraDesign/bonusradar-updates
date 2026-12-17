@@ -1,7 +1,7 @@
 {
- "version": "1.47.0",
- "notes": "## 1.47.0\n- Koken: onder elk recept staat Gekookt. De ingrediënten gaan in één keer lager in de voorraad, met Ongedaan.\n- Om 20:00 komt één rustige vraag \"Wat hebben jullie gegeten?\", alleen als niemand kookte. Overslaan mag. Tijd en aan/uit in Instellingen → Huishoudens.\n- Eigen gerechten: tik 2 of meer producten aan en bewaar het. De volgende keer staat het bovenaan, voor iedereen in huis.\n- Weggegooid: tik het aan bij een product in de voorraad. Onderin de Voorraad-tab zie je wat er deze maand weg ging.",
- "apk": "apk/Bonusradar-1.47.0.apk",
- "size": 4781163,
- "sha256": "89a11f6c1a0ea636b881a92c95273dac67492060a31d3139304ceb4c37acd206"
+ "version": "1.48.0",
+ "notes": "## 1.48.0\n- Radar van je huis: op home staat één tegel met wat nu telt. Dat is iets wat half op is en nu in de bonus, hoeveel je kunt inslaan, of een eigen gerecht in de bonus. Eén tik zet het op het lijstje van het huis.\n- Hooguit één melding per dag.\n- Voorraad, Deze week: ben je weg of zijn er logeerders, dan past het tempo zich aan.\n- Eens per week vraagt de app \"Nog in huis?\" voor wat lang niet is aangeraakt.",
+ "apk": "apk/Bonusradar-1.48.0.apk",
+ "size": 4784455,
+ "sha256": "5d3a8f0cd578715d209d3379018a0b693a88d8c52d7ea6fe3cd6c6042856feae"
 }
