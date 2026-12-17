@@ -1,7 +1,7 @@
 {
- "version": "1.48.0",
- "notes": "## 1.48.0\n- Radar van je huis: op home staat één tegel met wat nu telt. Dat is iets wat half op is en nu in de bonus, hoeveel je kunt inslaan, of een eigen gerecht in de bonus. Eén tik zet het op het lijstje van het huis.\n- Hooguit één melding per dag.\n- Voorraad, Deze week: ben je weg of zijn er logeerders, dan past het tempo zich aan.\n- Eens per week vraagt de app \"Nog in huis?\" voor wat lang niet is aangeraakt.",
- "apk": "apk/Bonusradar-1.48.0.apk",
- "size": 4784455,
- "sha256": "5d3a8f0cd578715d209d3379018a0b693a88d8c52d7ea6fe3cd6c6042856feae"
+ "version": "1.48.1",
+ "notes": "## 1.48.1\n- Het Voorraad-scherm begint nu onder de camera, met dezelfde kop als Producten.\n- Rustiger: Scannen staat rechts naast de titel, Kastronde en Deze week zijn kleine knoppen eronder. Er is vaste ruimte tussen de blokken en de uitlegtekst is weg.",
+ "apk": "apk/Bonusradar-1.48.1.apk",
+ "size": 4784671,
+ "sha256": "bf274c56ffa23597c09f2d544e66b67da5da5fe9f68705cd27eb0c6ed9c1a029"
 }
