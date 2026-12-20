@@ -1,7 +1,7 @@
 {
- "version": "1.48.2-native.68",
+ "version": "1.48.2-native.69",
  "notes": "## Nieuw voor je huishouden\n- Zet iemand iets op het lijstje van het huis, dan krijgen de anderen één melding, een minuut na het laatste product.\n- Aantekening bij een boodschap: tik op het product en typ bijvoorbeeld halfvol of de grote. Je ziet hem in blauw met een potloodje onder de naam.\n- Een uitlegscherm over de voorraad en aantekeningen, ook te vinden onder het lijstje-kiezen.",
- "apk": "apk/Bonusradar-native-1.48.2-native.68.apk",
- "size": 4488802,
- "sha256": "f2728ab2a1147853223743dc3f2c1f183f11063a2c618207fa8063e9576dbe17"
+ "apk": "apk/Bonusradar-native-1.48.2-native.69.apk",
+ "size": 4505194,
+ "sha256": "7984766d5a890618f32757f5d2cb56ea87d304ecd0c6ff3e1552730f76b7ff1c"
 }
